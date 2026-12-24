@@ -28,8 +28,8 @@ Mostly Java 21 on Paper 1.21. If vanilla doesn't have what a server or video nee
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <p><strong><img src="./assets/villagerstudio.png" height="14" alt="" />&nbsp;&nbsp;VillagerStudio</strong><br/><sub>Paper · Pack</sub></p>
-      <p>Pose villagers, set keyframes, and play cutscenes in-game.</p>
+      <p><strong><img src="./assets/cinematics.png" height="14" alt="" />&nbsp;&nbsp;Cinematics</strong><br/><sub>Paper · Folia</sub></p>
+      <p>In-game camera paths and cutscenes for custom servers, not real recordings.</p>
     </td>
     <td width="50%" valign="top">
       <p><strong><img src="./assets/npcontrol.png" height="14" alt="" />&nbsp;&nbsp;NPControl</strong><br/><sub>Paper · Mannequins</sub></p>
