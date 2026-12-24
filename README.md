@@ -6,7 +6,7 @@
     <td valign="middle">
       <h1>pavios</h1>
       <p>Hey, I'm pavios (<code>pavv_</code>). I code Paper plugins, SMP twists, and custom 3D models for servers and videos.</p>
-      <p><a href="https://pavios.is-a.dev">pavios.is-a.dev</a> &nbsp;/&nbsp; Discord: <code>pavios</code> &nbsp;/&nbsp; IGN: <code>pavv_</code></p>
+      <p><a href="https://pavios.work">pavios.work</a> &nbsp;/&nbsp; Discord: <code>pavios</code> &nbsp;/&nbsp; IGN: <code>pavv_</code></p>
     </td>
   </tr>
 </table>
